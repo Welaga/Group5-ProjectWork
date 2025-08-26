@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f7f9fc;
+  color: #333;
+}
+
+header {
+  background-color: #1e293b;
+  color: white;
+  padding: 25px 20px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.demo-note {
+  text-align: center;
+  background: #fff3cd;
+  padding: 12px;
+  font-size: 16px;
+  color: #856404;
+  border-bottom: 1px solid #e0c981;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 25px 30px;
+  transition: 0.3s ease;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 20px;
+  color: #1f2937;
+}
+
+form .form-group {
+  margin-bottom: 18px;
+}
+
+label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 16px;
+  font-size: 15px;
+  background-color: #3b82f6;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #2563eb;
+}
+
+#infoBox {
+  margin-top: 20px;
+  background: #e6ffed;
+  border-left: 5px solid #22c55e;
+  padding: 15px;
+  display: none;
+  animation: fadeIn 0.6s ease-in;
+}
+
+.features button {
+  margin-right: 10px;
+  margin-top: 10px;
+  background-color: #10b981;
+}
+
+.features button:hover {
+  background-color: #059669;
+}
+
+#audioPlayer,
+#videoPlayer {
+  display: none;
+  margin-top: 15px;
+  width: 100%;
+}
+
+#changeBgBtn {
+  background-color: #f59e0b;
+}
+
+#changeBgBtn:hover {
+  background-color: #d97706;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

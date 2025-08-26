@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JavaScript Demo - Student Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>Student JavaScript Interaction Demo</header>
+  <div class="demo-note">
+    🎓 This is a demonstration of JavaScript with a student form and additional features.
+  </div>
+
+  <div class="wrapper">
+    <!-- Form Section -->
+    <div class="card">
+      <h2>Student Information Form</h2>
+      <form id="studentForm">
+        <div class="form-group">
+          <label for="username">Name</label>
+          <input type="text" id="username" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" required />
+        </div>
+
+        <div class="form-group">
+          <label for="course">Course</label>
+          <input type="text" id="course" required />
+        </div>
+
+        <div class="form-group">
+          <label for="level">Level</label>
+          <select id="level" required>
+            <option value="">Select</option>
+            <option>100</option>
+            <option>200</option>
+            <option>300</option>
+            <option>400</option>
+          </select>
+        </div>
+
+        <button type="submit">Submit</button>
+      </form>
+
+      <div id="infoBox"></div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="card features">
+      <h2>🎮 JavaScript Media & Interaction</h2>
+      <button id="playAudioBtn">Play Audio 🎵</button>
+      <button id="playVideoBtn">Play Video 🎬</button>
+      <button id="changeBgBtn">Change Page Background 🌈</button>
+
+      <audio id="audioPlayer" controls>
+        <source src="audio.mp3" type="audio/mp3" />
+        Your browser does not support audio.
+      </audio>
+
+      <video id="videoPlayer" controls>
+        <source src="video.mp4" type="video/mp4" />
+        Your browser does not support video.
+      </video>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
